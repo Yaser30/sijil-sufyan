@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "sec-plan",
+      "title": "خطة النشاط الطلابي",
+      "description": "الخطة المعتمدة وبرامج الأسابيع الثمانية عشر",
+      "icon": "calendar",
+      "visible": true
+    },
+    {
+      "id": "sec-reports",
+      "title": "تقارير تنفيذ البرامج",
+      "description": "بطاقات وتقارير تنفيذ برامج النشاط أسبوعًا أسبوعًا",
+      "icon": "file-text",
+      "visible": true
+    },
+    {
+      "id": "sec-occasions",
+      "title": "الأيام والمناسبات",
+      "description": "توثيق الأيام العالمية والمناسبات الوطنية في تبويباتها",
+      "icon": "flag",
+      "visible": true
+    },
+    {
+      "id": "sec-achievements",
+      "title": "المسابقات والإنجازات",
+      "description": "مسابقات الطلاب وجوائزهم وإنجازات المدرسة",
+      "icon": "trophy",
+      "visible": true
+    },
+    {
+      "id": "sec-partnership",
+      "title": "الشراكة المجتمعية",
+      "description": "شراكات المدرسة مع المجتمع لخدمة أبنائها",
+      "icon": "handshake",
+      "visible": true
+    },
+    {
+      "id": "sec-announcements",
+      "title": "الإعلانات والمنشورات",
+      "description": "إعلانات المدرسة ومنشورات النشاط",
+      "icon": "megaphone",
+      "visible": true
+    },
+    {
+      "id": "sec-radio",
+      "title": "الإذاعة المدرسية",
+      "description": "برامج الإذاعة المدرسية وشواهدها",
+      "icon": "mic",
+      "visible": true
+    },
+    {
+      "id": "sec-safety",
+      "title": "الأمن والسلامة",
+      "description": "برامج الأمن والسلامة المدرسية والمرورية",
+      "icon": "shield",
+      "visible": true
+    },
+    {
+      "id": "sec-system",
+      "title": "طلاب النظام",
+      "description": "برامج الانضباط والنظام المدرسي وشواهدها",
+      "icon": "users",
+      "visible": true
+    },
+    {
+      "id": "sec-awareness",
+      "title": "برنامج الوعي الفكري",
+      "description": "برامج الوعي الفكري وشواهد تنفيذها",
+      "icon": "lightbulb",
+      "visible": true
+    }
+  ],
+  "tabs": [
+    {
+      "id": "tab-occ-1",
+      "sectionId": "sec-occasions",
+      "title": "اليوم الوطني 96",
+      "visible": true
+    },
+    {
+      "id": "tab-occ-2",
+      "sectionId": "sec-occasions",
+      "title": "يوم المعلم",
+      "visible": true
+    },
+    {
+      "id": "tab-occ-3",
+      "sectionId": "sec-occasions",
+      "title": "أسبوع الفضاء العالمي",
+      "visible": true
+    },
+    {
+      "id": "tab-occ-4",
+      "sectionId": "sec-occasions",
+      "title": "اليوم العالمي لمكافحة الفساد ومسابقة نزاهة",
+      "visible": true
+    },
+    {
+      "id": "tab-occ-5",
+      "sectionId": "sec-occasions",
+      "title": "اليوم العالمي للغة العربية",
+      "visible": true
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "تأهّل إلى مستوى المملكة في مسابقة القرآن الكريم",
+      "body": "طالب من الصف السادس يفوز على مستوى تعليم مكة المكرمة ويتأهل للمرحلة الثالثة على مستوى المملكة، فهنيئًا لمدرستنا وأسرته.",
+      "date": "2026-12-21",
+      "visible": true
+    },
+    {
+      "id": "ann-2",
+      "title": "شهادة جمعية أسبوع الفضاء العالمي",
+      "body": "حصلت مدرستنا على شهادة مشاركة من جمعية أسبوع الفضاء العالمي تقديرًا لتفعيلها أسبوع الفضاء 2026.",
+      "date": "2026-12-21",
+      "visible": true
+    },
+    {
+      "id": "ann-3",
+      "title": "خطة النشاط كاملة في السجل",
+      "body": "برامج الأسابيع الثمانية عشر موثقة في قسم خطة النشاط الطلابي.",
+      "date": "2026-12-25",
+      "visible": true
+    }
+  ],
+  "files": [
+    {
+      "id": "file-mybvxhvd-vl9du4",
+      "sectionId": "sec-system",
+      "tabId": null,
+      "title": "طلاب النظام",
+      "description": "",
+      "fileName": "IMG_٢٠٢٦١٠٢٩_٠٧١٥٢٨_٩٣٢.jpg",
+      "path": "uploads/1798740968377-IMG_-_-_-.jpg",
+      "mime": "image/jpeg",
+      "size": 2740609,
+      "createdAt": "2026-12-31T18:16:08.377Z"
+    }
+  ]
+}
