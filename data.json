@@ -2,13 +2,6 @@
   "version": 1,
   "sections": [
     {
-      "id": "sec-plan",
-      "title": "خطة النشاط الطلابي",
-      "description": "الخطة المعتمدة وبرامج الأسابيع الثمانية عشر",
-      "icon": "calendar",
-      "visible": false
-    },
-    {
       "id": "sec-mybxrd67-ni459t",
       "title": "خطة النشاط الطلابي",
       "description": "الخطة المعتمدة",
