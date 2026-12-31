@@ -180,6 +180,66 @@
       "mime": "image/jpeg",
       "size": 1669496,
       "createdAt": "2026-12-31T18:20:12.890Z"
+    },
+    {
+      "id": "file-onedrive-quran-1448",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "إعلان مسابقة القرآن الكريم",
+      "description": "شاهد من مجلد الإعلانات والمنشورات في OneDrive – الفصل الدراسي الأول 1448",
+      "fileName": "quran-competition.jpg",
+      "path": "uploads/quran-competition.jpg",
+      "mime": "image/jpeg",
+      "size": 175018,
+      "createdAt": "2026-12-31T20:53:01.000Z"
+    },
+    {
+      "id": "file-onedrive-traffic-safety-1448",
+      "sectionId": "sec-safety",
+      "tabId": null,
+      "title": "منشور السلامة المرورية: مسؤوليتنا جميعًا",
+      "description": "شاهد من مجلد السلامة المرورية ضمن شواهد البرامج والدورات في OneDrive – الفصل الدراسي الأول 1448",
+      "fileName": "traffic-safety.jpg",
+      "path": "uploads/traffic-safety.jpg",
+      "mime": "image/jpeg",
+      "size": 1166397,
+      "createdAt": "2026-12-31T20:53:02.000Z"
+    },
+    {
+      "id": "file-onedrive-awareness-1448",
+      "sectionId": "sec-awareness",
+      "tabId": null,
+      "title": "الوعي الفكري: حصانة لعقولنا",
+      "description": "شاهد من مجلد الوعي الفكري ضمن شواهد البرامج والدورات في OneDrive – الفصل الدراسي الأول 1448",
+      "fileName": "intellectual-awareness.jpg",
+      "path": "uploads/intellectual-awareness.jpg",
+      "mime": "image/jpeg",
+      "size": 448769,
+      "createdAt": "2026-12-31T20:53:03.000Z"
+    },
+    {
+      "id": "file-onedrive-national-day-96-1448",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-1",
+      "title": "احتفال اليوم الوطني السعودي 96",
+      "description": "شاهد من مجلد احتفال اليوم الوطني السعودي 96 ضمن شواهد البرامج والدورات في OneDrive – الفصل الدراسي الأول 1448",
+      "fileName": "national-day-96.jpg",
+      "path": "uploads/national-day-96.jpg",
+      "mime": "image/jpeg",
+      "size": 3882606,
+      "createdAt": "2026-12-31T20:53:04.000Z"
+    },
+    {
+      "id": "file-onedrive-digital-hero-1448",
+      "sectionId": "sec-reports",
+      "tabId": null,
+      "title": "ورقة عمل البطل الرقمي – الأمن السيبراني",
+      "description": "شاهد من مجلد الأمن السيبراني ضمن شواهد البرامج والدورات في OneDrive – الفصل الدراسي الأول 1448",
+      "fileName": "digital-hero.jpg",
+      "path": "uploads/digital-hero.jpg",
+      "mime": "image/jpeg",
+      "size": 524192,
+      "createdAt": "2026-12-31T20:53:05.000Z"
     }
   ]
 }
