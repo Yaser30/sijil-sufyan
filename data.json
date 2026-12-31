@@ -9,6 +9,13 @@
       "visible": false
     },
     {
+      "id": "sec-mybxrd67-ni459t",
+      "title": "خطة النشاط الطلابي",
+      "description": "الخطة المعتمدة للفصل الثاني",
+      "icon": "calendar",
+      "visible": true
+    },
+    {
       "id": "sec-reports",
       "title": "تقارير تنفيذ البرامج",
       "description": "بطاقات وتقارير تنفيذ برامج النشاط أسبوعًا أسبوعًا",
@@ -16,17 +23,17 @@
       "visible": true
     },
     {
-      "id": "sec-occasions",
-      "title": "الأيام والمناسبات",
-      "description": "توثيق الأيام العالمية والمناسبات الوطنية في تبويباتها",
-      "icon": "flag",
-      "visible": true
-    },
-    {
       "id": "sec-achievements",
       "title": "المسابقات والإنجازات",
       "description": "مسابقات الطلاب وجوائزهم وإنجازات المدرسة",
       "icon": "trophy",
+      "visible": true
+    },
+    {
+      "id": "sec-occasions",
+      "title": "الأيام والمناسبات",
+      "description": "توثيق الأيام العالمية والمناسبات الوطنية في تبويباتها",
+      "icon": "flag",
       "visible": true
     },
     {
@@ -69,13 +76,6 @@
       "title": "برنامج الوعي الفكري",
       "description": "برامج الوعي الفكري وشواهد تنفيذها",
       "icon": "lightbulb",
-      "visible": true
-    },
-    {
-      "id": "sec-mybxrd67-ni459t",
-      "title": "خطة النشاط الطلابي",
-      "description": "الخطة المعتمدة للفصل الثاني",
-      "icon": "calendar",
       "visible": true
     }
   ],
