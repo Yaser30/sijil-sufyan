@@ -151,6 +151,42 @@
       "mime": "image/jpeg",
       "size": 2138739,
       "createdAt": "2026-12-31T18:17:03.913Z"
+    },
+    {
+      "id": "file-mybw1paj-qyfq1h",
+      "sectionId": "sec-system",
+      "tabId": null,
+      "title": "طلاب النظام",
+      "description": "",
+      "fileName": "512368.jpg",
+      "path": "uploads/1798741164619-512368.jpg",
+      "mime": "image/jpeg",
+      "size": 3693915,
+      "createdAt": "2026-12-31T18:19:24.619Z"
+    },
+    {
+      "id": "file-mybw2biq-t05dp4",
+      "sectionId": "sec-system",
+      "tabId": null,
+      "title": "طلاب النظام",
+      "description": "",
+      "fileName": "512365.jpg",
+      "path": "uploads/1798741193426-512365.jpg",
+      "mime": "image/jpeg",
+      "size": 2367204,
+      "createdAt": "2026-12-31T18:19:53.426Z"
+    },
+    {
+      "id": "file-mybw2qje-oq5wdl",
+      "sectionId": "sec-system",
+      "tabId": null,
+      "title": "طلاب النظام",
+      "description": "",
+      "fileName": "512364.jpg",
+      "path": "uploads/1798741212890-512364.jpg",
+      "mime": "image/jpeg",
+      "size": 1669496,
+      "createdAt": "2026-12-31T18:20:12.890Z"
     }
   ]
 }
