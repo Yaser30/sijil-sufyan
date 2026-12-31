@@ -6,7 +6,7 @@
       "title": "خطة النشاط الطلابي",
       "description": "الخطة المعتمدة وبرامج الأسابيع الثمانية عشر",
       "icon": "calendar",
-      "visible": true
+      "visible": false
     },
     {
       "id": "sec-reports",
