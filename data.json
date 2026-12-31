@@ -139,6 +139,18 @@
       "mime": "image/jpeg",
       "size": 2740609,
       "createdAt": "2026-12-31T18:16:08.377Z"
+    },
+    {
+      "id": "file-mybvyoq1-uwhbhj",
+      "sectionId": "sec-system",
+      "tabId": null,
+      "title": "طلاب النظام",
+      "description": "",
+      "fileName": "IMG_٢٠٢٦٠٩١٥_٠٧٠٠٤٨_٦٩٦.jpg",
+      "path": "uploads/1798741023913-IMG_-_-_-.jpg",
+      "mime": "image/jpeg",
+      "size": 2138739,
+      "createdAt": "2026-12-31T18:17:03.913Z"
     }
   ]
 }
