@@ -70,6 +70,13 @@
       "description": "برامج الوعي الفكري وشواهد تنفيذها",
       "icon": "lightbulb",
       "visible": true
+    },
+    {
+      "id": "sec-mybxrd67-ni459t",
+      "title": "خطة النشاط الطلابي الفصل الثاني",
+      "description": "الخطة المعتمدة للفصل الثاني",
+      "icon": "calendar",
+      "visible": true
     }
   ],
   "tabs": [
