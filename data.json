@@ -1110,6 +1110,18 @@
       "mime": "image/jpeg",
       "size": 128629,
       "createdAt": "2027-01-01T08:28:06.738Z"
+    },
+    {
+      "id": "file-mycqejj3-pyh8w9",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycpw27e-0q61v7",
+      "title": "اليوم العالمي للغه العربيه - صورة 1",
+      "description": "",
+      "fileName": "arabic-language-day-1.jpg",
+      "path": "uploads/1798792152159-arabic-language-day-1.jpg",
+      "mime": "image/jpeg",
+      "size": 342081,
+      "createdAt": "2027-01-01T08:29:12.159Z"
     }
   ]
 }
