@@ -222,6 +222,12 @@
       "sectionId": "sec-reports",
       "title": "مسابقة القرآن الكريم",
       "visible": true
+    },
+    {
+      "id": "tab-mycssjv7-vfrt9q",
+      "sectionId": "sec-reports",
+      "title": "مسابقة نزاهه",
+      "visible": true
     }
   ],
   "announcements": [
