@@ -912,6 +912,18 @@
       "mime": "image/jpeg",
       "size": 117502,
       "createdAt": "2027-01-01T07:56:58.425Z"
+    },
+    {
+      "id": "file-mycpagxm-y3fv7c",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycoj3yd-0maaje",
+      "title": "الأمن السيبراني - صورة 6",
+      "description": "",
+      "fileName": "cybersecurity-6.jpg",
+      "path": "uploads/1798790282554-cybersecurity-6.jpg",
+      "mime": "image/jpeg",
+      "size": 124744,
+      "createdAt": "2027-01-01T07:58:02.554Z"
     }
   ]
 }
