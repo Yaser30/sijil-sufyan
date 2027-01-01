@@ -1392,6 +1392,18 @@
       "mime": "image/jpeg",
       "size": 203999,
       "createdAt": "2027-01-01T09:07:08.501Z"
+    },
+    {
+      "id": "file-mycs0ksx-vmmz9j",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycrz86f-06gnzl",
+      "title": "فوز الطالب اشرف محمد في مسابقة القرآن الكريم - صورة 1",
+      "description": "",
+      "fileName": "ashraf-quran-1.jpg",
+      "path": "uploads/1798794859857-ashraf-quran-1.jpg",
+      "mime": "image/jpeg",
+      "size": 200977,
+      "createdAt": "2027-01-01T09:14:19.857Z"
     }
   ]
 }
