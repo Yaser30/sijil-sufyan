@@ -132,6 +132,12 @@
       "sectionId": "sec-reports",
       "title": "توقيع شراكه مع الكأس للرياضة",
       "visible": true
+    },
+    {
+      "id": "tab-mycohwwl-mes8vm",
+      "sectionId": "sec-reports",
+      "title": "اسبوع العودة للدراسة",
+      "visible": true
     }
   ],
   "announcements": [
