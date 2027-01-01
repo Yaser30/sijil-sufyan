@@ -1212,6 +1212,18 @@
       "mime": "image/jpeg",
       "size": 103055,
       "createdAt": "2027-01-01T08:41:50.225Z"
+    },
+    {
+      "id": "file-mycqyfg8-mjvx7k",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycqvtzb-e56ptn",
+      "title": "حضور لقاء مسابقة الأميرة صيتة - صورة 1",
+      "description": "",
+      "fileName": "princess-seeta-meeting-1.jpg",
+      "path": "uploads/1798793079992-princess-seeta-meeting-1.jpg",
+      "mime": "image/jpeg",
+      "size": 62765,
+      "createdAt": "2027-01-01T08:44:39.992Z"
     }
   ]
 }
