@@ -2198,6 +2198,18 @@
       "mime": "image/jpeg",
       "size": 245687,
       "createdAt": "2027-01-01T16:49:18.606Z"
+    },
+    {
+      "id": "file-myd8b126-n2n2yj",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور مسابقة نزاهة",
+      "description": "",
+      "fileName": "ann-nazaha.jpg",
+      "path": "uploads/1798822221342-ann-nazaha.jpg",
+      "mime": "image/jpeg",
+      "size": 245954,
+      "createdAt": "2027-01-01T16:50:21.342Z"
     }
   ]
 }
