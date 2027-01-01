@@ -198,6 +198,12 @@
       "sectionId": "sec-reports",
       "title": "حفل تكريم الفائزين بمسابقة القرآن",
       "visible": true
+    },
+    {
+      "id": "tab-mycrguj6-skxx34",
+      "sectionId": "sec-reports",
+      "title": "خدمة مجتمعية من شركة حليب السعودية",
+      "visible": true
     }
   ],
   "announcements": [
