@@ -936,6 +936,18 @@
       "mime": "image/jpeg",
       "size": 159285,
       "createdAt": "2027-01-01T07:59:06.032Z"
+    },
+    {
+      "id": "file-mycpdfim-lrofhf",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycoljev-ghtevn",
+      "title": "الوعي الفكري - منشور 2",
+      "description": "",
+      "fileName": "awareness-2.jpg",
+      "path": "uploads/1798790420686-awareness-2.jpg",
+      "mime": "image/jpeg",
+      "size": 152840,
+      "createdAt": "2027-01-01T08:00:20.686Z"
     }
   ]
 }
