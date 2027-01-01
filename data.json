@@ -168,6 +168,12 @@
       "sectionId": "sec-reports",
       "title": "تكريم الفائزين في مسابقه الفضاء وافضل اذاعه",
       "visible": true
+    },
+    {
+      "id": "tab-mycqjofw-ylo4eg",
+      "sectionId": "sec-reports",
+      "title": "حضور احتفال اليوم الوطني 96 في قاعة الملك فهد بالتعليم",
+      "visible": true
     }
   ],
   "announcements": [
