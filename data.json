@@ -2186,6 +2186,18 @@
       "mime": "image/jpeg",
       "size": 213439,
       "createdAt": "2027-01-01T16:48:16.812Z"
+    },
+    {
+      "id": "file-myd89oni-i6hzec",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور أسبوع الفضاء",
+      "description": "",
+      "fileName": "ann-space.jpg",
+      "path": "uploads/1798822158606-ann-space.jpg",
+      "mime": "image/jpeg",
+      "size": 245687,
+      "createdAt": "2027-01-01T16:49:18.606Z"
     }
   ]
 }
