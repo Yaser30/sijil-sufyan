@@ -114,6 +114,12 @@
       "sectionId": "sec-reports",
       "title": "احتفال اليوم الوطني السعودي 96",
       "visible": true
+    },
+    {
+      "id": "tab-mycjg7um-cng448",
+      "sectionId": "sec-reports",
+      "title": "الاحتفال بيوم المعلم",
+      "visible": true
     }
   ],
   "announcements": [
