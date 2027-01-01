@@ -828,6 +828,18 @@
       "mime": "image/jpeg",
       "size": 225374,
       "createdAt": "2027-01-01T07:49:44.519Z"
+    },
+    {
+      "id": "file-mycp13zd-4dtpgo",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycohwwl-mes8vm",
+      "title": "اسبوع العودة للدراسة - صورة 9",
+      "description": "",
+      "fileName": "back-to-school-9.jpg",
+      "path": "uploads/1798789845865-back-to-school-9.jpg",
+      "mime": "image/jpeg",
+      "size": 146168,
+      "createdAt": "2027-01-01T07:50:45.865Z"
     }
   ]
 }
