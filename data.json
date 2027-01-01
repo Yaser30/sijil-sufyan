@@ -924,6 +924,18 @@
       "mime": "image/jpeg",
       "size": 124744,
       "createdAt": "2027-01-01T07:58:02.554Z"
+    },
+    {
+      "id": "file-mycpbtww-dswvts",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycoljev-ghtevn",
+      "title": "الوعي الفكري - منشور 1",
+      "description": "",
+      "fileName": "awareness-1.jpg",
+      "path": "uploads/1798790346032-awareness-1.jpg",
+      "mime": "image/jpeg",
+      "size": 159285,
+      "createdAt": "2027-01-01T07:59:06.032Z"
     }
   ]
 }
