@@ -1434,6 +1434,18 @@
       "mime": "image/jpeg",
       "size": 352891,
       "createdAt": "2027-01-01T09:18:41.281Z"
+    },
+    {
+      "id": "file-mycs7jfu-4zj76s",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycs26yo-7wmjqk",
+      "title": "مسابقة اسبوع الفضاء - صورة 2",
+      "description": "",
+      "fileName": "space-week-competition-2.jpg",
+      "path": "uploads/1798795184682-space-week-competition-2.jpg",
+      "mime": "image/jpeg",
+      "size": 168546,
+      "createdAt": "2027-01-01T09:19:44.682Z"
     }
   ]
 }
