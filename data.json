@@ -378,6 +378,18 @@
       "mime": "image/jpeg",
       "size": 249810,
       "createdAt": "2027-01-01T06:38:28.382Z"
+    },
+    {
+      "id": "file-mycmhpx2-voz5ni",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycjdtjd-z7krdi",
+      "title": "احتفال اليوم الوطني السعودي 96 - صورة 5",
+      "description": "",
+      "fileName": "national-day-5.jpg",
+      "path": "uploads/1798785581942-national-day-5.jpg",
+      "mime": "image/jpeg",
+      "size": 337588,
+      "createdAt": "2027-01-01T06:39:41.942Z"
     }
   ]
 }
