@@ -2210,6 +2210,18 @@
       "mime": "image/jpeg",
       "size": 245954,
       "createdAt": "2027-01-01T16:50:21.342Z"
+    },
+    {
+      "id": "file-myd8ce9v-m6u75p",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور اليوم العالمي للغة العربية",
+      "description": "",
+      "fileName": "ann-arabic.jpg",
+      "path": "uploads/1798822285123-ann-arabic.jpg",
+      "mime": "image/jpeg",
+      "size": 90320,
+      "createdAt": "2027-01-01T16:51:25.123Z"
     }
   ]
 }
