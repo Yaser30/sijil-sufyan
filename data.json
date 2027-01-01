@@ -180,6 +180,12 @@
       "sectionId": "sec-reports",
       "title": "حضور اللقاء التاريخي بضوابط الانظمه المنظمه للانشطه الطلابيه للانشطه",
       "visible": true
+    },
+    {
+      "id": "tab-mycqvtzb-e56ptn",
+      "sectionId": "sec-reports",
+      "title": "حضور لقاء مسابقة الأميرة صيتة",
+      "visible": true
     }
   ],
   "announcements": [
