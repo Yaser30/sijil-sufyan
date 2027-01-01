@@ -1938,6 +1938,18 @@
       "mime": "image/jpeg",
       "size": 90320,
       "createdAt": "2027-01-01T11:23:50.969Z"
+    },
+    {
+      "id": "file-mycwpue1-n51gn6",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-5",
+      "title": "اليوم العالمي للغة العربية - صورة 3",
+      "description": "",
+      "fileName": "occ-arabic-3.jpg",
+      "path": "uploads/1798802757145-occ-arabic-3.jpg",
+      "mime": "image/jpeg",
+      "size": 51161,
+      "createdAt": "2027-01-01T11:25:57.145Z"
     }
   ]
 }
