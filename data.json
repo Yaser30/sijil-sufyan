@@ -2246,6 +2246,18 @@
       "mime": "image/jpeg",
       "size": 159285,
       "createdAt": "2027-01-01T16:53:32.050Z"
+    },
+    {
+      "id": "file-myd8ggcx-lr10or",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور الأمن السيبراني",
+      "description": "",
+      "fileName": "ann-cyber.jpg",
+      "path": "uploads/1798822474449-ann-cyber.jpg",
+      "mime": "image/jpeg",
+      "size": 63845,
+      "createdAt": "2027-01-01T16:54:34.449Z"
     }
   ]
 }
