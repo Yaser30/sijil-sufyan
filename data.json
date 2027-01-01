@@ -702,6 +702,18 @@
       "mime": "image/jpeg",
       "size": 151695,
       "createdAt": "2027-01-01T07:23:38.479Z"
+    },
+    {
+      "id": "file-myco3png-nw745w",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycnlj7l-lfu2rs",
+      "title": "توقيع شراكه مع الكأس للرياضة - صورة 3",
+      "description": "",
+      "fileName": "alkas-partnership-3.jpg",
+      "path": "uploads/1798788287644-alkas-partnership-3.jpg",
+      "mime": "image/jpeg",
+      "size": 172857,
+      "createdAt": "2027-01-01T07:24:47.644Z"
     }
   ]
 }
