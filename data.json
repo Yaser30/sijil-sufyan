@@ -2078,6 +2078,18 @@
       "mime": "image/jpeg",
       "size": 173823,
       "createdAt": "2027-01-01T15:56:27.749Z"
+    },
+    {
+      "id": "file-myd7fxii-bjrh79",
+      "sectionId": "sec-radio",
+      "tabId": null,
+      "title": "طلاب الإذاعة المدرسية 1",
+      "description": "",
+      "fileName": "radio1448-1.jpg",
+      "path": "uploads/1798820770409-radio1448-1.jpg",
+      "mime": "image/jpeg",
+      "size": 312268,
+      "createdAt": "2027-01-01T16:26:10.410Z"
     }
   ]
 }
