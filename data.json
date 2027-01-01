@@ -1194,6 +1194,18 @@
       "mime": "image/jpeg",
       "size": 213684,
       "createdAt": "2027-01-01T08:37:28.673Z"
+    },
+    {
+      "id": "file-mycqusgh-q46dvf",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycqtcjx-21byjj",
+      "title": "حضور اللقاء التاريخي بضوابط الانظمه المنظمه للانشطه الطلابيه للانشطه - صورة 1",
+      "description": "",
+      "fileName": "activity-rules-meeting-1.jpg",
+      "path": "uploads/1798792910225-activity-rules-meeting-1.jpg",
+      "mime": "image/jpeg",
+      "size": 103055,
+      "createdAt": "2027-01-01T08:41:50.225Z"
     }
   ]
 }
