@@ -10,8 +10,8 @@
     },
     {
       "id": "sec-reports",
-      "title": "شواهد تنفيذ البرامج",
-      "description": "شواهد تنفيذ برامج النشاط",
+      "title": "تقارير تنفيذ البرامج",
+      "description": "بطاقات وتقارير تنفيذ برامج النشاط أسبوعًا أسبوعًا",
       "icon": "file-text",
       "visible": true
     },
@@ -20,7 +20,7 @@
       "title": "المسابقات والإنجازات",
       "description": "مسابقات الطلاب وجوائزهم وإنجازات المدرسة",
       "icon": "trophy",
-      "visible": false
+      "visible": true
     },
     {
       "id": "sec-occasions",
@@ -2162,6 +2162,18 @@
       "mime": "image/jpeg",
       "size": 251793,
       "createdAt": "2027-01-01T16:33:45.312Z"
+    },
+    {
+      "id": "file-myd86y4m-fmh073",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور اليوم الوطني 96",
+      "description": "",
+      "fileName": "ann-national.jpg",
+      "path": "uploads/1798822030918-ann-national.jpg",
+      "mime": "image/jpeg",
+      "size": 337588,
+      "createdAt": "2027-01-01T16:47:10.918Z"
     }
   ]
 }
