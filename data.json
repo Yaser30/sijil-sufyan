@@ -120,6 +120,12 @@
       "sectionId": "sec-reports",
       "title": "الاحتفال بيوم المعلم",
       "visible": true
+    },
+    {
+      "id": "tab-mycnkidb-luokdz",
+      "sectionId": "sec-reports",
+      "title": "الإشراف",
+      "visible": true
     }
   ],
   "announcements": [
