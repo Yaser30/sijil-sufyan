@@ -2258,6 +2258,18 @@
       "mime": "image/jpeg",
       "size": 63845,
       "createdAt": "2027-01-01T16:54:34.449Z"
+    },
+    {
+      "id": "file-myd8ht1q-j07tz7",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور أسبوع العودة للدراسة",
+      "description": "",
+      "fileName": "ann-back.jpg",
+      "path": "uploads/1798822537550-ann-back.jpg",
+      "mime": "image/jpeg",
+      "size": 263700,
+      "createdAt": "2027-01-01T16:55:37.550Z"
     }
   ]
 }
