@@ -2138,6 +2138,18 @@
       "mime": "image/jpeg",
       "size": 182668,
       "createdAt": "2027-01-01T16:04:25.132Z"
+    },
+    {
+      "id": "file-myd6pjsl-1vf9sr",
+      "sectionId": "sec-radio",
+      "tabId": null,
+      "title": "طلاب الإذاعة المدرسية 6",
+      "description": "",
+      "fileName": "radio-student-6.jpg",
+      "path": "uploads/1798819539573-radio-student-6.jpg",
+      "mime": "image/jpeg",
+      "size": 130576,
+      "createdAt": "2027-01-01T16:05:39.573Z"
     }
   ]
 }
