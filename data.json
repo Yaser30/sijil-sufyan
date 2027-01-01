@@ -1770,6 +1770,18 @@
       "mime": "image/jpeg",
       "size": 251909,
       "createdAt": "2027-01-01T10:03:12.993Z"
+    },
+    {
+      "id": "file-myctssc5-itnsm8",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-2",
+      "title": "يوم المعلم - صورة 4",
+      "description": "",
+      "fileName": "occ-teachers-4.jpg",
+      "path": "uploads/1798797855605-occ-teachers-4.jpg",
+      "mime": "image/jpeg",
+      "size": 249960,
+      "createdAt": "2027-01-01T10:04:15.605Z"
     }
   ]
 }
