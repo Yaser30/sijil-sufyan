@@ -1248,6 +1248,18 @@
       "mime": "image/jpeg",
       "size": 169910,
       "createdAt": "2027-01-01T08:47:33.417Z"
+    },
+    {
+      "id": "file-mycra5dj-jpjdn7",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycr8qly-yb17ew",
+      "title": "حفل تكريم الفائزين بمسابقة القرآن - صورة 1",
+      "description": "",
+      "fileName": "quran-winners-1.jpg",
+      "path": "uploads/1798793626807-quran-winners-1.jpg",
+      "mime": "image/jpeg",
+      "size": 186429,
+      "createdAt": "2027-01-01T08:53:46.807Z"
     }
   ]
 }
