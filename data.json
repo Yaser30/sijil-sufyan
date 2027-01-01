@@ -2042,6 +2042,18 @@
       "mime": "image/jpeg",
       "size": 159285,
       "createdAt": "2027-01-01T14:39:30.812Z"
+    },
+    {
+      "id": "file-myd3qz64-jgiybo",
+      "sectionId": "sec-awareness",
+      "tabId": null,
+      "title": "برنامج الوعي الفكري — ملصق توعوي 2",
+      "description": "",
+      "fileName": "awareness-sec-2.jpg",
+      "path": "uploads/1798814567308-awareness-sec-2.jpg",
+      "mime": "image/jpeg",
+      "size": 152840,
+      "createdAt": "2027-01-01T14:42:47.308Z"
     }
   ]
 }
