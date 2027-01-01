@@ -1710,6 +1710,18 @@
       "mime": "image/jpeg",
       "size": 378074,
       "createdAt": "2027-01-01T09:57:46.739Z"
+    },
+    {
+      "id": "file-myctlu8m-mgpwb4",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-1",
+      "title": "اليوم الوطني 96 - صورة 4",
+      "description": "",
+      "fileName": "occ-national-3.jpg",
+      "path": "uploads/1798797531478-occ-national-3.jpg",
+      "mime": "image/jpeg",
+      "size": 322254,
+      "createdAt": "2027-01-01T09:58:51.478Z"
     }
   ]
 }
