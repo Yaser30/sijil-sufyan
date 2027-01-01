@@ -2222,6 +2222,18 @@
       "mime": "image/jpeg",
       "size": 90320,
       "createdAt": "2027-01-01T16:51:25.123Z"
+    },
+    {
+      "id": "file-myd8dsjv-1b78nz",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور اليوم العالمي للتسامح",
+      "description": "",
+      "fileName": "ann-tolerance.jpg",
+      "path": "uploads/1798822350283-ann-tolerance.jpg",
+      "mime": "image/jpeg",
+      "size": 136364,
+      "createdAt": "2027-01-01T16:52:30.283Z"
     }
   ]
 }
