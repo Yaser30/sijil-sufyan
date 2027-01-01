@@ -1122,6 +1122,18 @@
       "mime": "image/jpeg",
       "size": 342081,
       "createdAt": "2027-01-01T08:29:12.159Z"
+    },
+    {
+      "id": "file-mycqfvj8-do5txu",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycpyhk1-xq4rwz",
+      "title": "تكريم الفائزين في مسابقه الفضاء وافضل اذاعه - صورة 1",
+      "description": "",
+      "fileName": "space-winners-1.jpg",
+      "path": "uploads/1798792214372-space-winners-1.jpg",
+      "mime": "image/jpeg",
+      "size": 256236,
+      "createdAt": "2027-01-01T08:30:14.372Z"
     }
   ]
 }
