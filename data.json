@@ -2234,6 +2234,18 @@
       "mime": "image/jpeg",
       "size": 136364,
       "createdAt": "2027-01-01T16:52:30.283Z"
+    },
+    {
+      "id": "file-myd8f47m-06e8x3",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور الوعي الفكري",
+      "description": "",
+      "fileName": "ann-awareness.jpg",
+      "path": "uploads/1798822412050-ann-awareness.jpg",
+      "mime": "image/jpeg",
+      "size": 159285,
+      "createdAt": "2027-01-01T16:53:32.050Z"
     }
   ]
 }
