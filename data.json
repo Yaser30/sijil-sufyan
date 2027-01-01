@@ -1026,6 +1026,18 @@
       "mime": "image/jpeg",
       "size": 208997,
       "createdAt": "2027-01-01T08:20:11.972Z"
+    },
+    {
+      "id": "file-mycq4f65-93u40i",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycpuuxo-uc059k",
+      "title": "اليوم العالمي للتسامح - صورة 4",
+      "description": "",
+      "fileName": "tolerance-day-4.jpg",
+      "path": "uploads/1798791679949-tolerance-day-4.jpg",
+      "mime": "image/jpeg",
+      "size": 170468,
+      "createdAt": "2027-01-01T08:21:19.949Z"
     }
   ]
 }
