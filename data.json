@@ -20,7 +20,7 @@
       "title": "المسابقات والإنجازات",
       "description": "مسابقات الطلاب وجوائزهم وإنجازات المدرسة",
       "icon": "trophy",
-      "visible": true
+      "visible": false
     },
     {
       "id": "sec-occasions",
