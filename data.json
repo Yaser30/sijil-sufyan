@@ -1554,6 +1554,18 @@
       "mime": "image/jpeg",
       "size": 275230,
       "createdAt": "2027-01-01T09:28:23.821Z"
+    },
+    {
+      "id": "file-mycsv3uq-vqart5",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycss7c3-x0mo0o",
+      "title": "مسابقة القرآن الكريم - صورة 1",
+      "description": "",
+      "fileName": "quran-competition-1.jpg",
+      "path": "uploads/1798796284226-quran-competition-1.jpg",
+      "mime": "image/jpeg",
+      "size": 140976,
+      "createdAt": "2027-01-01T09:38:04.226Z"
     }
   ]
 }
