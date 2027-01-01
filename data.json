@@ -216,6 +216,12 @@
       "sectionId": "sec-reports",
       "title": "مسابقة اسبوع الفضاء",
       "visible": true
+    },
+    {
+      "id": "tab-mycss7c3-x0mo0o",
+      "sectionId": "sec-reports",
+      "title": "مسابقة القرآن الكريم",
+      "visible": true
     }
   ],
   "announcements": [
