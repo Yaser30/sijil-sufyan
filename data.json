@@ -1818,6 +1818,18 @@
       "mime": "image/jpeg",
       "size": 168546,
       "createdAt": "2027-01-01T10:07:25.638Z"
+    },
+    {
+      "id": "file-mycty7aa-vp7on8",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-3",
+      "title": "أسبوع الفضاء العالمي - صورة 3",
+      "description": "",
+      "fileName": "occ-space-3.jpg",
+      "path": "uploads/1798798108258-occ-space-3.jpg",
+      "mime": "image/jpeg",
+      "size": 133952,
+      "createdAt": "2027-01-01T10:08:28.258Z"
     }
   ]
 }
