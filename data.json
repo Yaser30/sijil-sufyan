@@ -486,6 +486,18 @@
       "mime": "image/jpeg",
       "size": 251909,
       "createdAt": "2027-01-01T06:49:34.108Z"
+    },
+    {
+      "id": "file-mycmvzts-54sich",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycjg7um-cng448",
+      "title": "الاحتفال بيوم المعلم - صورة 4",
+      "description": "",
+      "fileName": "teachers-day-4.jpg",
+      "path": "uploads/1798786247968-teachers-day-4.jpg",
+      "mime": "image/jpeg",
+      "size": 249960,
+      "createdAt": "2027-01-01T06:50:47.968Z"
     }
   ]
 }
