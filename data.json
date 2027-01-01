@@ -144,6 +144,12 @@
       "sectionId": "sec-reports",
       "title": "الأمن السيبراني",
       "visible": true
+    },
+    {
+      "id": "tab-mycoljev-ghtevn",
+      "sectionId": "sec-reports",
+      "title": "الوعي الفكري",
+      "visible": true
     }
   ],
   "announcements": [
