@@ -666,6 +666,18 @@
       "mime": "image/jpeg",
       "size": 137990,
       "createdAt": "2027-01-01T07:20:18.136Z"
+    },
+    {
+      "id": "file-mycnzc88-3rtr5l",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycnkidb-luokdz",
+      "title": "الإشراف - صورة 8",
+      "description": "",
+      "fileName": "supervision-8.jpg",
+      "path": "uploads/1798788083624-supervision-8.jpg",
+      "mime": "image/jpeg",
+      "size": 109186,
+      "createdAt": "2027-01-01T07:21:23.624Z"
     }
   ]
 }
