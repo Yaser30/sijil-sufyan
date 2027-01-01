@@ -102,6 +102,12 @@
       "sectionId": "sec-occasions",
       "title": "اليوم العالمي للغة العربية",
       "visible": true
+    },
+    {
+      "id": "tab-mycjaf5z-0atowm",
+      "sectionId": "sec-reports",
+      "title": "اجتماع فريق التميز",
+      "visible": true
     }
   ],
   "announcements": [
