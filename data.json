@@ -1842,6 +1842,18 @@
       "mime": "image/jpeg",
       "size": 195735,
       "createdAt": "2027-01-01T10:09:39.590Z"
+    },
+    {
+      "id": "file-mycu1b51-ewuaol",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-3",
+      "title": "أسبوع الفضاء العالمي - صورة 5",
+      "description": "",
+      "fileName": "occ-space-5.jpg",
+      "path": "uploads/1798798253221-occ-space-5.jpg",
+      "mime": "image/jpeg",
+      "size": 227632,
+      "createdAt": "2027-01-01T10:10:53.221Z"
     }
   ]
 }
