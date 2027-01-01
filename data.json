@@ -1566,6 +1566,18 @@
       "mime": "image/jpeg",
       "size": 140976,
       "createdAt": "2027-01-01T09:38:04.226Z"
+    },
+    {
+      "id": "file-mycsweuk-3vwi62",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycssjv7-vfrt9q",
+      "title": "مسابقة نزاهه - صورة 1",
+      "description": "",
+      "fileName": "nazaha-competition-1.jpg",
+      "path": "uploads/1798796345132-nazaha-competition-1.jpg",
+      "mime": "image/jpeg",
+      "size": 112526,
+      "createdAt": "2027-01-01T09:39:05.132Z"
     }
   ]
 }
