@@ -1878,6 +1878,18 @@
       "mime": "image/jpeg",
       "size": 174511,
       "createdAt": "2027-01-01T10:13:12.889Z"
+    },
+    {
+      "id": "file-mycu5s5v-3xn01p",
+      "sectionId": "sec-occasions",
+      "tabId": "tab-occ-4",
+      "title": "اليوم العالمي لمكافحة الفساد ومسابقة نزاهة - صورة 3",
+      "description": "",
+      "fileName": "occ-nazaha-3.jpg",
+      "path": "uploads/1798798461907-occ-nazaha-3.jpg",
+      "mime": "image/jpeg",
+      "size": 119423,
+      "createdAt": "2027-01-01T10:14:21.907Z"
     }
   ]
 }
