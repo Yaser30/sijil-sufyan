@@ -306,6 +306,18 @@
       "mime": "image/jpeg",
       "size": 209825,
       "createdAt": "2027-01-01T05:27:26.499Z"
+    },
+    {
+      "id": "file-mycjy6p8-w65347",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycjdfik-ybud6p",
+      "title": "اجتماع فريق التميز 5",
+      "description": "",
+      "fileName": "excellence-team-5.jpg",
+      "path": "uploads/1798781311340-excellence-team-5.jpg",
+      "mime": "image/jpeg",
+      "size": 121236,
+      "createdAt": "2027-01-01T05:28:31.341Z"
     }
   ]
 }
