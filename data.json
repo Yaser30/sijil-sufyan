@@ -1140,6 +1140,18 @@
       "mime": "image/jpeg",
       "size": 256236,
       "createdAt": "2027-01-01T08:30:14.372Z"
+    },
+    {
+      "id": "file-mycql2pf-21b9pn",
+      "sectionId": "sec-reports",
+      "tabId": "tab-mycqjofw-ylo4eg",
+      "title": "حضور احتفال اليوم الوطني 96 في قاعة الملك فهد بالتعليم - صورة 1",
+      "description": "",
+      "fileName": "national-day-hall-1.jpg",
+      "path": "uploads/1798792456947-national-day-hall-1.jpg",
+      "mime": "image/jpeg",
+      "size": 199516,
+      "createdAt": "2027-01-01T08:34:16.947Z"
     }
   ]
 }
