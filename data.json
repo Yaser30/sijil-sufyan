@@ -2174,6 +2174,18 @@
       "mime": "image/jpeg",
       "size": 337588,
       "createdAt": "2027-01-01T16:47:10.918Z"
+    },
+    {
+      "id": "file-myd88cz0-x7yn6m",
+      "sectionId": "sec-announcements",
+      "tabId": null,
+      "title": "منشور يوم المعلم",
+      "description": "",
+      "fileName": "ann-teachers.jpg",
+      "path": "uploads/1798822096812-ann-teachers.jpg",
+      "mime": "image/jpeg",
+      "size": 213439,
+      "createdAt": "2027-01-01T16:48:16.812Z"
     }
   ]
 }
